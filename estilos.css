@@ -1,0 +1,52 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.formulario {
+  display: grid;
+  gap: 15px;
+  max-width: 600px;
+  margin: auto;
+}
+
+/* Elementos de texto y botones */
+input, .boton {
+  padding: 10px;
+  font-size: 16px;
+}
+
+.boton {
+  background: #333;
+  color: white;
+  border: none;
+  cursor: pointer;
+  grid-column: 1 / -1; /* botón ocupa toda la fila */
+}
+
+.boton:hover {
+  background: #555;
+}
+
+/* En pantallas grandes → 2 columnas */
+@media (min-width: 700px) {
+  .formulario {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+
+  .formulario label {
+    justify-self: end;
+    padding-right: 10px;
+  }
+
+  .formulario input {
+    width: 100%;
+  }
+}
+
